@@ -1,0 +1,24 @@
+# Archivos de entorno y secretos (¡NUNCA SUBIR ESTO!)
+.env
+.env.*
+
+# Entornos virtuales de Python
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos temporales generados por el bot (imágenes descargadas o extraídas del PDF)
+temp_page_*.png
+temp_user_photo_*.jpg
+*.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
